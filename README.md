@@ -1,16 +1,18 @@
-## Hi there 👋
+# Yo, I'm VortexGhost60
 
-<!--
-**VortexGhost60/VortexGhost60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Less talk, more commits. Full-stack engineer.
 
-Here are some ideas to get you started:
+> Hey folks! Data analyst | Dart | native Malay, learning Bulgarian 🎸 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔨 Building my dotfiles
+- 🧪 Exploring CLI design
+- 📍 Around Brisbane, Australia
+- ⚡ I own more keyboards than desks.
+- HTML & CSS, Kotlin & Android, Python & Django, Python, Go & Rust, C#, Zig
+- 🔭 Currently building my dotfiles
+- 🗣️ Portuguese & Malay speaker
+- Enjoys electronics
+- Usually outside when the weather cooperates
+- developer tooling
+- open source
+- Native Russian, fluent French
